@@ -1,56 +1,31 @@
 User-Agent: *
 Allow: /
+Disallow: /*__next.
+Disallow: /*index.txt$
+Disallow: /*?_rsc=
 
 User-Agent: Googlebot
-Allow: /
-
-User-Agent: Bingbot
-Allow: /
-
+User-Agent: Googlebot-Image
 User-Agent: Google-Extended
-Allow: /
-
-User-Agent: GPTBot
-Allow: /
-
-User-Agent: OAI-SearchBot
-Allow: /
-
-User-Agent: ChatGPT-User
-Allow: /
-
-User-Agent: ClaudeBot
-Allow: /
-
-User-Agent: Claude-SearchBot
-Allow: /
-
-User-Agent: Claude-User
-Allow: /
-
-User-Agent: PerplexityBot
-Allow: /
-
-User-Agent: Perplexity-User
-Allow: /
-
-User-Agent: Applebot
-Allow: /
-
-User-Agent: Applebot-Extended
-Allow: /
-
+User-Agent: Bingbot
+User-Agent: msnbot
 User-Agent: DuckDuckBot
-Allow: /
-
+User-Agent: Applebot
+User-Agent: Applebot-Extended
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Amazonbot
+User-Agent: meta-externalagent
 User-Agent: CCBot
 Allow: /
+Disallow: /*__next.
+Disallow: /*index.txt$
+Disallow: /*?_rsc=
 
-User-Agent: Amazonbot
-Allow: /
-
-User-Agent: meta-externalagent
-Allow: /
-
-Host: https://locksmithreading.uk
 Sitemap: https://locksmithreading.uk/sitemap.xml
